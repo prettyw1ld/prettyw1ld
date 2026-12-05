@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" width="100%" alt="prettyw1ld — Damir Khodzhiev, fullstack developer, QA engineer and business analyst. C# .NET, Java Android, Python Django. QA / BA at Taskin, Moscow / Perm. Next to the name, Chiikawa sits at a keyboard at night, drawn in code characters with pink /// blush" />
+  <img src="assets/banner-light.svg" width="100%" alt="prettyw1ld — Damir Khodzhiev, fullstack developer, QA engineer and business analyst. C# .NET, Python Django, n8n workflows and QA Lead at Taskin, Moscow / Perm. Next to the name, Chiikawa sits at a keyboard at night, drawn in code characters with pink /// blush" />
 </picture>
 
 <table>
