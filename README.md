@@ -6,11 +6,11 @@
 <table>
 <tr>
 <td width="140" align="center" valign="middle">
-<img src="assets/chiikawa-cherry.gif" width="112" alt="Chiikawa, a small white character, happily eating a red cherry" />
+<img src="assets/chiikawa-cherry.gif" width="50" alt="Chiikawa, a small white character, happily eating a red cherry" />
 </td>
 <td valign="middle">
 
-I build client-server apps end to end — from the database schema and REST API to the desktop or mobile client — and then break them on purpose as a QA. I like systems where backend, data, UX and business process meet in one working product.
+My contacts!
 
 [denikolop@mail.ru](mailto:denikolop@mail.ru) · [Telegram @prettywi1d](https://t.me/prettywi1d)
 
