@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="203" height="42" viewBox="0 0 203 42" role="img" aria-labelledby="title">
+  <title id="title">denikolop@mail.ru</title>
+  <rect x=".5" y=".5" width="202" height="41" rx="14" fill="#f6e5e9" stroke="#dfbfca"/>
+  <g transform="translate(15 12)" fill="none" stroke="#68374a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="1" y="3" width="18" height="13" rx="3"/><path d="m2 5 8 6 8-6"/>
+  </g>
+  <text x="44" y="26" fill="#68374a" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">denikolop@mail.ru</text>
+</svg>

@@ -3,20 +3,14 @@
   <img src="assets/banner-light.svg" width="100%" alt="prettyw1ld — Damir Khodzhiev, fullstack developer, QA engineer and business analyst. C# .NET, Python Django, n8n workflows and QA Lead at Taskin, Moscow / Perm. Next to the name, Chiikawa sits at a keyboard at night, drawn in code characters with pink /// blush" />
 </picture>
 
-<table>
-<tr>
-<td width="140" align="center" valign="middle">
-<img src="assets/chiikawa-cherry.gif" width="50" alt="Chiikawa, a small white character, happily eating a red cherry" />
-</td>
-<td valign="middle">
-
-My contacts!
-
-[denikolop@mail.ru](mailto:denikolop@mail.ru) · [Telegram @prettywi1d](https://t.me/prettywi1d)
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="assets/chiikawa-cherry.gif" width="50" alt="" /><br />
+  <strong>My contacts</strong>
+</p>
+<p align="center">
+  <a href="mailto:denikolop@mail.ru"><img src="assets/contact-email.svg" width="203" alt="Email: denikolop@mail.ru" /></a>
+  <a href="https://t.me/prettywi1d"><img src="assets/contact-telegram.svg" width="161" alt="Telegram: @prettywi1d" /></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
@@ -43,8 +37,8 @@ My contacts!
 
 <p>
 <a href="https://github.com/prettyw1ld/Pushik"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/project-desktop-helper-dark.svg" />
-  <img src="assets/project-desktop-helper-light.svg" width="100%" alt="Pushik: «Пушик», a pixel cat that lives on top of all windows and teaches 60+ users to use a computer — points at real buttons, notices when a step is done, explains parts of the screen and warns about scams. Works offline. Stack: Electron, TypeScript, UI Automation, Vosk, Groq. Pictured: Pushik, a ginger pixel cat, sits on top of an app window and points at a button" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/project-pushik-dark.svg" />
+  <img src="assets/project-pushik-light.svg" width="100%" alt="Пушик, a pixel cat that lives on top of all windows and teaches 60+ users to use a computer — points at real buttons, notices when a step is done, explains parts of the screen and warns about scams. Works offline. Stack: Electron, TypeScript, UI Automation, Vosk, Groq. Pictured: Pushik, a ginger pixel cat, sits on top of an app window and points at a button" />
 </picture></a>
 </p>
 

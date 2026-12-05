@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="161" height="42" viewBox="0 0 161 42" role="img" aria-labelledby="title">
+  <title id="title">@prettywi1d</title>
+  <rect x=".5" y=".5" width="160" height="41" rx="14" fill="#e5ecf2" stroke="#c2d0db"/>
+  <g transform="translate(15 12)" fill="none" stroke="#345168" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m1 9 18-7-4 15-6-5-3 3v-5l9-6"/>
+  </g>
+  <text x="44" y="26" fill="#345168" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="600">@prettywi1d</text>
+</svg>
