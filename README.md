@@ -26,7 +26,7 @@ My contacts!
 ## About me
 
 <table>
-<tr><td width="140" valign="top">Now</td><td>QA / BA at Taskin (freelance exchange, task-in.ru)<br />Intern at Beeline — AI agent for the B2B department</td></tr>
+<tr><td width="140" valign="top">Now</td><td>QA Lead Taskin (freelance exchange, task-in.ru)<br />Intern at Beeline — AI agent`s for the B2B department</td></tr>
 <tr><td valign="top">Studying</td><td>Perm Aviation College, Information Systems & Programming, 4th year</td></tr>
 <tr><td valign="top">Based in</td><td>Moscow / Perm, RU</td></tr>
 <tr><td valign="top">Languages</td><td>Russian (native), English (C1), Turkish (B2)</td></tr>
